@@ -171,7 +171,6 @@
 * Kazecita
 * Kekwet
 * kirieshka
-* Kirieshka
 * KitsuneYume
 * klayfruit
 * Kofu
@@ -327,7 +326,6 @@
 * Sodamoth
 * soddistic_nature
 * solnpass
-* somsnosna
 * Somsnosna
 * SpaceBug
 * spectrumcore
@@ -342,7 +340,6 @@
 * Sugarcan3333
 * summersn0w
 * sunoka
-* sylvonis
 * Sylvonis
 * systemaciel
 * taechan
