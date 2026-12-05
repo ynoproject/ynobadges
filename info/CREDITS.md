@@ -34,7 +34,6 @@
 * Akiro
 * Akxzii
 * AlfaDream
-* Amadeus
 * Amamo
 * Ame
 * AmeTokage
@@ -171,8 +170,8 @@
 * Kasatate
 * Kazecita
 * Kekwet
-* Kirieshka
 * kirieshka
+* Kirieshka
 * KitsuneYume
 * klayfruit
 * Kofu
@@ -375,7 +374,6 @@
 * Vanna
 * VelvetKitty
 * vena
-* violetsita
 * VoislavJ
 * volta
 * vomitlaura
@@ -401,7 +399,6 @@
 * z1krispy
 * Zaakarias
 * Zahyou
-* Zarkv
 * Zelthra
 * Zethyer
 * Zimnior12
