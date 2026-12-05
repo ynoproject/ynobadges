@@ -343,8 +343,8 @@
 * Sugarcan3333
 * summersn0w
 * sunoka
-* Sylvonis
 * sylvonis
+* Sylvonis
 * systemaciel
 * taechan
 * taintedeve
