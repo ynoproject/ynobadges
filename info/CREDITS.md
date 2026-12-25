@@ -22,6 +22,7 @@
 * 11126
 * 501201
 * #NA
+* 2da
 * 2i9
 * 3heart
 * 3vr
@@ -66,6 +67,7 @@
 * BlackDoveDraws
 * blacksig
 * BluBiscuit
+* Blueset
 * Bonnie21343
 * BSL
 * BunnyBoi
@@ -102,6 +104,7 @@
 * deadsquid
 * deg
 * denji9099
+* Denji9099
 * depipisthief
 * desktopghost
 * doll
@@ -229,6 +232,7 @@
 * Murasaki no Yume
 * mycringeswag7
 * Myshfelk
+* mythicalunarian
 * MZD
 * Nabisae
 * Nada Afterwards
@@ -374,6 +378,7 @@
 * VelvetKitty
 * vena
 * VoislavJ
+* Volta
 * volta
 * vomitlaura
 * VoxlAlien
