@@ -1,26 +1,8 @@
 {
-  "bp": 20,
-  "reqType": "tagArrays",
-  "reqStringArrays": [
-    [
-      "fc_house_outside",
-      "fc_house_oni_room"
-    ],
-    [
-      "fc_world_a_wilderness",
-      "fc_world_a_house_section",
-      "fc_world_a_main"
-    ],
-    [
-      "fc_world_b_barracks",
-      "fc_world_b_main"
-    ],
-    [
-      "fc_dungeon"
-    ]
-  ],
+  "bp": 0,
   "map": 120,
   "secretMap": true,
   "art": "BluBiscuit",
-  "batch": 132
+  "batch": 132,
+  "secretCondition": true
 }
