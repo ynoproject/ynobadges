@@ -103,8 +103,8 @@
 * dawnchorrus
 * deadsquid
 * deg
-* denji9099
 * Denji9099
+* denji9099
 * depipisthief
 * desktopghost
 * doll
@@ -378,8 +378,8 @@
 * VelvetKitty
 * vena
 * VoislavJ
-* Volta
 * volta
+* Volta
 * vomitlaura
 * VoxlAlien
 * VoxSilentii
