@@ -10202,6 +10202,45 @@
     "ww_sea_bunny": {
       "name": "You Look Like Me!",
       "condition": "Interact with one of the sea bunnies in Watching Waters while using the Bunny Ears effect"
+    },
+    "drink_bench": {
+      "name": "Refreshment Water",
+      "description": "1..2..3... YOOO!!!",
+      "condition": "Buy a soda from the vending machine and drink it on the bench in Forest Pier and on Travel Hotel's balcony",
+      "checkbox": {
+        "drink_forest_pier": "Forest Pier",
+        "drink_travel_hotel": "Travel Hotel's balcony"
+      }
+    },
+    "tesselation_terrace_cityscape": {
+      "name": "A Residence from Afar",
+      "description": "The exact architecture has long been forgotten, and photographic memories wash away with time",
+      "condition": "Visit the cityscape of Tesselation Terrace"
+    },
+    "ttb_burning_figure_complex": {
+      "name": "Candleman",
+      "description": "A final spark fades, revealing a secret horizon.",
+      "condition": "Use the Teru Teru Bōzu effect on the Candleman in Complex"
+    },
+    "turquoise_city_lady": {
+      "name": "Cheri Cheri Lady",
+      "description": "Lady in a world with turquoise rooftops",
+      "condition": "Find the lady in turquoise clothes and use the Teru Teru Bōzu and Telephone effects near her in Turquoise Cityscape"
+    },
+    "tv_domino_maze": {
+      "name": "Timeout Zone",
+      "description": "Play a stupid game to win a stupid prize",
+      "condition": "Enter the TV area of Domino Maze"
+    },
+    "visit_cathode_wastes": {
+      "name": "Solitary Dream",
+      "description": "Surrounded by endless static, countless voices hide within the interference",
+      "condition": "Visit Cathode Wastes"
+    },
+    "visit_gentle_meadows": {
+      "name": "Meadow Days",
+      "description": "Let's frolick in the fields together.",
+      "condition": "Visit Gentle Meadows"
     }
   },
   "flow": {
@@ -14831,6 +14870,11 @@
       "name": "Snowball",
       "description": "Just a fluffy cute little snowball",
       "condition": "Obtain the Snow effect. If already obtained, return to where you have done so."
+    },
+    "okuri_crane_effect": {
+      "name": "Wings of Freedom",
+      "description": "Peacefully Gone",
+      "condition": "Obtain the Crane effect. If you have already unlocked it, return where it can be found in Reed Bed"
     }
   },
   "scarynikki": {
