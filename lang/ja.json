@@ -10198,7 +10198,7 @@
     "blue_yellow_raincoat": {
       "name": "リトルライトメア",
       "description": "ゲームは違うけど、レインコートは同じ。",
-      "condition": "劣過労息:青と黄でレインコートを着た人を見つける"
+      "condition": "劣過労息:青と黄でレインコートを着た青髪の人物に、めがねのエフェクトを装備して話しかける"
     },
     "hat_nexus_c_v_complete": {
       "name": "\"帽子祭り！\"",
@@ -10225,43 +10225,43 @@
       "condition": "うさみみのエフェクトを装備して、悲蒼海にいるうさぎウミウシに話しかける"
     },
     "drink_bench": {
-      "name": "Refreshment Water",
-      "description": "1..2..3... YOOO!!!",
-      "condition": "Buy a soda from the vending machine and drink it on the bench in Forest Pier and on Travel Hotel's balcony",
+      "name": "リフレッシュウォーター",
+      "description": "1…2…3… うおーっ！！！",
+      "condition": "桟橋の森のベンチとクラシックホテルのバルコニーにある自販機でソーダを買い、飲む",
       "checkbox": {
-        "drink_forest_pier": "Forest Pier",
-        "drink_travel_hotel": "Travel Hotel's balcony"
+        "drink_forest_pier": "桟橋の森",
+        "drink_travel_hotel": "クラシックホテル"
       }
     },
     "tesselation_terrace_cityscape": {
-      "name": "A Residence from Afar",
-      "description": "The exact architecture has long been forgotten, and photographic memories wash away with time",
-      "condition": "Visit the cityscape of Tesselation Terrace"
+      "name": "遠くの住まい",
+      "description": "正しい建築はとうに忘れ去られ、写真のような記憶も時とともに流れ去っていく",
+      "condition": "テセレーション:屋上エリアに到達する"
     },
     "ttb_burning_figure_complex": {
-      "name": "Candleman",
-      "description": "A final spark fades, revealing a secret horizon.",
-      "condition": "Use the Teru Teru Bōzu effect on the Candleman in Complex"
+      "name": "キャンドルマン",
+      "description": "最後の火花が消えゆき、秘密の地平線が姿を現す。",
+      "condition": "第二閉塞にいる火吹き線人にてるてるぼうずのエフェクトを使用する"
     },
     "turquoise_city_lady": {
-      "name": "Cheri Cheri Lady",
-      "description": "Lady in a world with turquoise rooftops",
-      "condition": "Find the lady in turquoise clothes and use the Teru Teru Bōzu and Telephone effects near her in Turquoise Cityscape"
+      "name": "チェリ・チェリ・レディ",
+      "description": "ターコイズの屋根が並ぶ世界のレディ",
+      "condition": "ターコイズの街並みで帽子をかぶった貴婦人を見つけ、近くでてるてるぼうずとくろでんわのエフェクトを使用する"
     },
     "tv_domino_maze": {
-      "name": "Timeout Zone",
-      "description": "Play a stupid game to win a stupid prize",
-      "condition": "Enter the TV area of Domino Maze"
+      "name": "タイムアウト・ゾーン",
+      "description": "くだらないゲームをすれば、くだらない賞品がもらえる",
+      "condition": "ドミノ迷路:時計とテレビに到達する"
     },
     "visit_cathode_wastes": {
-      "name": "Solitary Dream",
-      "description": "Surrounded by endless static, countless voices hide within the interference",
-      "condition": "Visit Cathode Wastes"
+      "name": "ひとりぼっちの夢",
+      "description": "終わりなき砂嵐に囲まれ、無数の声がノイズの中に隠れている",
+      "condition": "陰極墓地に到達する"
     },
     "visit_gentle_meadows": {
-      "name": "Meadow Days",
-      "description": "Let's frolick in the fields together.",
-      "condition": "Visit Gentle Meadows"
+      "name": "野原の日々",
+      "description": "一緒に野原ではしゃごう",
+      "condition": "そよぎ野原に到達する"
     }
   },
   "flow": {
